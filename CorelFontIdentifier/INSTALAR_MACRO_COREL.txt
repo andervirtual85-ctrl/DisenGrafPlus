@@ -1,0 +1,16 @@
+INSTALACI�N EN COREL DRAW
+
+1. Abre CorelDRAW.
+2. Ve a Herramientas > Macros > Editor de Visual Basic (o Administrador de macros).
+3. En el proyecto GlobalMacros, elige importar archivo .BAS.
+4. Selecciona IdentificadorFuente.bas.
+5. Cierra el editor y selecciona un texto editable en el lienzo.
+6. Ejecuta la macro IdentificarFuenteSeleccionada desde Herramientas > Macros.
+
+Para asignar un atajo:
+
+Herramientas > Personalizaci�n > Comandos > Macros.
+Busca IdentificadorFuente.IdentificarFuenteSeleccionada y as�gnale un atajo disponible.
+
+Esta primera macro solo identifica texto editable. Si el objeto est� convertido a curvas o es un PNG, informa que la fuente original ya no est� guardada.
+
